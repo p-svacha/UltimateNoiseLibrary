@@ -26,6 +26,9 @@ namespace UltimateNoiseLibrary
             if (Min.text == "") return null;
             if (Max.text == "") return null;
 
+            if (!float.TryParse(Min.text, out _)) return null;
+            if (!float.TryParse(Max.text, out _)) return null;
+
             float min = float.Parse(Min.text);
             float max = float.Parse(Max.text);
 

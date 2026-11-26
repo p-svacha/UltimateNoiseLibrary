@@ -2871,6 +2871,7 @@ MonoBehaviour:
   - {fileID: 4882292815959295671, guid: e5bcb3525674cd84aac1cd610d97aba0, type: 3}
   - {fileID: 7853387712982989563, guid: f2d64c9ba9751ce49bbbeb1bbc9d56a6, type: 3}
   - {fileID: 2928028229240368145, guid: d66eefd9dfcfe8a4f8d2618493cc38f1, type: 3}
+  - {fileID: 1621986187526876837, guid: a43f1a55eb75cd140b88b025bfb7aba6, type: 3}
   Connections: []
   IsDraggingCamera: 0
 --- !u!1 &1245590853

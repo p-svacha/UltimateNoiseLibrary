@@ -22,6 +22,7 @@ namespace UltimateNoiseLibrary
         {
             if (Node.Inputs[0] == null) return null;
             if (Input.text == "") return null;
+            if (!float.TryParse(Input.text, out _)) return null;
 
             float scale = float.Parse(Input.text);
 
